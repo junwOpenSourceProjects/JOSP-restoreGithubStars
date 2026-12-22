@@ -62,3 +62,4 @@ application*.properties
 
 # OS
 Thumbs.db
+*.pid

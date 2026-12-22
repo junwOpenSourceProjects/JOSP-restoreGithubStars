@@ -1,6 +1,6 @@
 package wo1261931780.JOSP_restoreGithubStars.service;
 
-import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
+import com.baomidou.mybatisplus.spring.service.impl.ServiceImpl;
 import org.springframework.stereotype.Service;
 import wo1261931780.JOSP_restoreGithubStars.entity.Repositories;
 import wo1261931780.JOSP_restoreGithubStars.mapper.RepositoriesMapper;
